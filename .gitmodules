@@ -1,0 +1,6 @@
+[submodule "nanoowl"]
+	path = nanoowl
+	url = https://github.com/NVIDIA-AI-IOT/nanoowl.git
+[submodule "ZoeDepth"]
+	path = ZoeDepth
+	url = https://github.com/isl-org/ZoeDepth
